@@ -8,9 +8,9 @@ The Makers Studio Agent is a Python script that:
 1. Fetches venue and lead data from a Notion CRM
 2. Uses OpenAI (gpt-3.5-turbo) to generate intelligent task recommendations
 3. Automatically creates tasks in Notion with priority, area, and due date
-4. Writes an AI brief summarizing priorities, risks, and proposed actions
+4. Writes an AI brief summarising priorities, risks, and proposed actions
 
-Built for The Makers Studio to streamline task management and prioritization.
+Built for The Makers Studio to streamline task management and prioritisation.
 
 ## Features
 
@@ -168,4 +168,4 @@ MIT
 
 ## Author
 
-Created for The Makers Studio by Jassis Sangha
+Created for The Makers Studio by Jassi Sangha
